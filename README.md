@@ -1,36 +1,15 @@
-### Hi there 👋
-### This is Luke's Github!
+### Luke
 
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/jinyuanlu)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/jinyuanlu/)
-[![Mail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:t@luke.archi)
+Agent infrastructure · Formal methods (TLA+, Alloy) · Linux systems (eBPF)
 
-Welcome to my Github page! I am Luke!  
+Tokyo · [1uke.io](https://1uke.io) · [LinkedIn](https://www.linkedin.com/in/jinyuanlu) · [t@luke.archi](mailto:t@luke.archi)
 
-<img align="right" alt="img" src="https://cdnb.artstation.com/p/assets/images/images/003/965/097/4k/shellz-art-tomwillfixit-25.jpg?1478990906" width="50%" height="auto" />
+#### Writing
 
+- [Your agent is a distributed system. Check it like one.](https://1uke.io/writing/your-agent-is-a-distributed-system/) — TLA+ model of an approval step ([spec](https://github.com/jinyuanlu/tla-agent-approval))
+- [Your agents can loop forever. Catch it before they run.](https://1uke.io/writing/prove-your-agent-workflow-terminates/) — Alloy + SPARK termination proofs ([spec](https://github.com/jinyuanlu/metaxon-spec))
+- [I built Nib to learn Japanese. It became a pipe for selected text.](https://1uke.io/writing/why-i-built-nib/)
 
-#### 🌱 Things I am currently working on: 
-- ML/Agentic system
-- Formal method: Alloy/TLA+
-- Observablity: eBPF
+#### Selected upstream contributions
 
-
-#### :computer: Programming languages and tools: 
-<p>
-	<img width="50%" align="right" src="https://github-readme-stats.vercel.app/api?username=jinyuanlu&show_icons=true&hide_border=true" />
-
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/golang/golang-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/scala-lang/scala-lang-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"></code>
-<br />
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/nvidia/nvidia-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/linux/linux-ar21.svg"></code>
-<br />
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-ar21.svg"></code>
-<code><img width="10%" src="https://www.vectorlogo.zone/logos/pytorch/pytorch-ar21.svg"></code>
-<code><img width="10%" src="https://raw.githubusercontent.com/llvm/mlir-www/main/website/static/LogoAssets/logo/svg/full_color/mlir-identity-02.svg"></code>
-</p>
-
-<sub>Credits to: <br/>[Shellz](https://www.artstation.com/shellz-art) for the wonderfull [picture](https://www.artstation.com/artwork/qbP9n)</sub>
+- [stablyai/orca#58994](https://github.com/stablyai/orca/pull/58994) — rank Needs-you, unread, then working bots in Agent Activity sort
